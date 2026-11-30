@@ -1,5 +1,6 @@
 import React from 'react'
 import Navbar from '../components/Navbar'
+import HeroSection from '../components/HeroSection'
 
 const App = () => {
   return (
@@ -8,7 +9,7 @@ const App = () => {
         <Navbar />
 
         <section id="home" className="min-h-screen">
-          {/* Hero Component */}
+         <HeroSection/>
         </section>
 
 

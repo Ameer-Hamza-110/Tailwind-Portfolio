@@ -2,12 +2,12 @@ import React from 'react'
 
 const WorkSection = () => {
     return (
-        <section className='bg-stone-50 py-8'>
+        <section className='bg-stone-50 py-8 mb-6'>
             <main className='max-w-7xl mx-auto  space-y-3 md:space-y-4 px-6 '>
                 <p className='font-medium text-[12px] text-orange-700'>01 / SELECTED WORK</p>
                 <h1 className='text-stone-900 font-semibold text-3xl md:text-5xl'>Selected work, <br />
                     not just screenshots.</h1>
-                <p className='font-normal text-stone-600 text-[16px] mb-7'>Two concept explorations. Space for your next real-world project.</p>
+                <p className='font-light text-stone-600 text-[16px] mb-7'>Two concept explorations. Space for your next real-world project.</p>
 
                 <a href='https://shopnest-pern-by-hamza.netlify.app/' target='_blank' className='grid grid-cols-12 bg-white border focus:outline-none border-stone-200 rounded-xl'>
 
@@ -19,7 +19,7 @@ const WorkSection = () => {
                     {/* Right section */}
                     <div className='col-span-12 md:col-span-8 px-4 md:px-8 py-6 space-y-2 md:space-y-4 md:flex flex-col justify-center'>
                         <p className='text-stone-600 font-medium text-[12px]'>01 / E-COMMERCE</p>
-                        <h1 className='text-stone-900 font-semibold text-2xl md:text-3xl'>ShopNest – E-Commerce Platform</h1>
+                        <h1 className='text-stone-900 font-semibold text-2xl md:text-3xl'>ShopNest</h1>
                         <h3 className='text-stone-800 font-medium text-lg'>Online Shopping & Store Management</h3>
                         <p className='text-sm text-stone-600'>A full-stack e-commerce platform with shopping, orders, and admin management.</p>
                         <div className='flex flex-wrap gap-2 py-2'>
@@ -44,8 +44,8 @@ const WorkSection = () => {
 
                     {/* Right section */}
                     <div className='col-span-12 order-2 md:order-1 md:col-span-8 px-4 md:px-8 py-6 space-y-2 md:space-y-4 md:flex flex-col justify-center'>
-                        <p className='text-stone-600 font-medium text-[12px]'>01 / Portfolio</p>
-                        <h1 className='text-stone-900 font-semibold text-2xl md:text-3xl'>MERN Portfolio</h1>
+                        <p className='text-stone-600 font-medium text-[12px]'>02 / Portfolio</p>
+                        <h1 className='text-stone-900 font-semibold text-2xl md:text-3xl'>Portfolio</h1>
                         <h3 className='text-stone-800 font-medium text-lg'>Authentication & Project Management</h3>
                         <p className='text-sm text-stone-600'>A portfolio platform with secure authentication and project management.</p>
                         <div className='flex flex-wrap gap-2 py-2'>

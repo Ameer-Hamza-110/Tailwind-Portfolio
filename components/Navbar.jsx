@@ -16,7 +16,7 @@ const Navbar = () => {
 
                 {/* Mobile Menu */}
                 <a
-                    href="#about"
+                    href="#contact"
                     className="md:hidden flex gap-2 text-orange-700 font-medium items-center"
                 >
                     <span>Let's talk</span>
@@ -33,7 +33,7 @@ const Navbar = () => {
                     </li>
                     <li>
                         <a
-                            href="#about"
+                            href="#contact"
                             className="flex gap-2 text-orange-700 font-medium items-center"
                         >
                             <span>Let's talk</span>

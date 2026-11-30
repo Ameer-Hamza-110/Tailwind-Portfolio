@@ -12,18 +12,18 @@ const HeroSection = () => {
 
                     <h1 className='text-4xl sm:text-5xl font-bold text-stone-900 mb-4 md:mb-6'>From pixel <br /> to <span className='text-orange-700'> possibility. </span></h1>
 
-                    <p className='text-sm sm:text-lg text-stone-600  mb-4 md:mb-6'>I build web experiences from interface to database. Thoughtful on the outside. Solid underneath.</p>
+                    <p className='text-[16px] font-light lg:text-lg text-stone-600  mb-4 md:mb-6'>I build web experiences from interface to database. Thoughtful on the outside. Solid underneath.</p>
 
                     <div className='flex  items-left gap-4'>
-                        <a href='#home' className='flex gap-2 bg-stone-900 text-white px-3 py-2 sm:px-4 sm:py-3 rounded-lg text-sm'>View my work <ArrowRight size={20} /></a>
+                        <a href='#work' className='flex gap-2 bg-stone-900 text-white px-3 py-2 sm:px-4 sm:py-3 rounded-lg text-sm'>View my work <ArrowRight size={20} /></a>
 
-                        <a href='#about' className='flex gap-2 text-orange-700 px-3 py-2 sm:px-4 sm:py-3 rounded-lg text-sm'>About Me <ArrowUpRight size={20} /></a>
+                        <a href='#stack' className='flex gap-2 text-orange-700 px-3 py-2 sm:px-4 sm:py-3 rounded-lg text-sm'>About Me <ArrowUpRight size={20} /></a>
                     </div>
                 </div>
 
                 {/* Right Side */}
                 <div className='col-span-12 md:col-span-5 flex justify-start md:justify-center py-8'>
-                    <div className='flex shadow flex-col justify-center border border-stone-200 rounded-lg bg-white w-sm sm:w-sm '>
+                    <div className='flex  flex-col justify-center border border-stone-200 rounded-lg bg-white w-sm sm:w-sm '>
                         <img src="/Workspace · generated editorial image@2x.png" alt="Hero Image" className='w-full rounded-t-lg' />
                         <div className='flex py-4 px-4 gap-2 text-sm text-stone-600'><CodeXml className='text-orange-700' size={20} /> <span>Build simply. Think deeply.</span></div>
                     </div>

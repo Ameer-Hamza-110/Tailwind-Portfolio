@@ -6,9 +6,9 @@ const ContactSection = () => {
         <section className='bg-stone-900  py-12'>
             <main className='max-w-7xl mx-auto  space-y-3 px-6  grid grid-cols-12 '>
                 <div className='col-span-12  lg:col-span-7 space-y-6 flex flex-col justify-center lg:px-10'>
-                    <p className='font-medium text-[12px] text-orange-300'>02 / About & Stack WORK</p>
-                    <h1 className='text-white font-semibold text-3xl md:text-5xl'>Curious by nature. <br />
-                        Full-stack by craft.</h1>
+                    <p className='font-medium text-[12px] text-orange-300'>03 / SAY HELLO</p>
+                    <h1 className='text-white font-semibold text-3xl md:text-5xl'>Have something <br />
+                        in mind?</h1>
                     <p className='font-light text-stone-200 text-[16px] '>A project, a question, or just a good conversation. <br />
                         Reach out directly — no forms, no fuss.</p>
                 </div>
@@ -39,7 +39,7 @@ const ContactSection = () => {
                             <Link className='text-orange-300' />
                             <div className='space-y-1'>
                                 <h1 className='text-white text-[16px]'>LinkedIn</h1>
-                                <p className='text-stone-200 text-[12px]' >https://www.linkedin.com/in/ <br/> ameer-hamza-jameel-556717332</p>
+                                <p className='text-stone-200 text-[12px]' >https://www.linkedin.com/in/ <br /> ameer-hamza-jameel-556717332</p>
                             </div>
                         </div>
                         <ArrowUpRight size={20} className='text-orange-300' />
